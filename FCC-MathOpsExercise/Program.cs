@@ -5,7 +5,8 @@ float value3 = 4.3f;
 int result1 = System.Convert.ToInt32((decimal)value1 / value2);
 Console.WriteLine($"Divide value1 by value2, display the result as an int: {result1}");
 
-decimal result2 = System.Convert.ToDecimal((float)value2 / value3);
+// decimal result2 = System.Convert.ToDecimal((float)value2 / value3);
+decimal result2 = value2 / (decimal)value3;
 Console.WriteLine($"Divide value2 by value3, display the result as a decimal: {result2}");
 
 float result3 = value3 / (float)value1;
